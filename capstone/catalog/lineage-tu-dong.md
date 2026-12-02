@@ -29,4 +29,4 @@ flowchart LR
 
 > Ghi ít nhất một khác biệt giữa sơ đồ này và sơ đồ vẽ tay, và vì sao công cụ không thấy (hoặc vì sao nhóm vẽ sai). Có thể ghi ở đây hoặc ở mục cuối của `lineage-doanh-thu-theo-kenh.md`.
 
--
+- Sơ đồ tự động có 6 cạnh, thiếu cạnh `su_kien_ung_dung --> chuyen_di` so với 7 cạnh trong `lineage-doanh-thu-theo-kenh.md` vì `scripts/lineage.py` chỉ đọc các file `du-lieu/sql/0*.sql`, còn bước tổng hợp sự kiện ứng dụng thành bảng `chuyen_di` diễn ra trong mã nguồn ứng dụng đặt xe.
